@@ -5,3 +5,7 @@ __pycache__/
 venv/
 .env
 .ruff_cache
+*.tfstate
+*.tfstate.backup
+*.lock.hcl
+terraform-provider-docker_v4.7.0
